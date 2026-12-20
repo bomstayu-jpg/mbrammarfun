@@ -1,0 +1,6 @@
+{
+  "name": "Ug's Grammar Quest",
+  "description": "A comic-book 10-level English grammar cheat sheet, interactive quest map, comic lessons, irregular verbs trainer, and AI writing checker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

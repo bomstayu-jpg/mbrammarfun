@@ -1,0 +1,121 @@
+@import "tailwindcss";
+
+@theme {
+  --color-gold: #F59E0B;
+  --color-on-gold: #1A1B23;
+  --color-gold-container: #FEF3C7;
+  --color-on-gold-container: #78350F;
+  --color-success: #15803D;
+  --color-on-success: #FFFFFF;
+  --color-success-container: #DCFCE7;
+  --color-on-success-container: #14532D;
+  --color-comic-ink: #1A1B23;
+  --color-light-primary: #0037B0;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #1D4ED8;
+  --color-light-on-primary-container: #CAD3FF;
+  --color-light-secondary: #4D5B94;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #B0BEFE;
+  --color-light-on-secondary-container: #3D4C83;
+  --color-light-tertiary: #7F2500;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #A73400;
+  --color-light-on-tertiary-container: #FFC9B7;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+  --color-light-background: #FAF8FF;
+  --color-light-on-background: #1A1B23;
+  --color-light-surface: #FAF8FF;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F3F2FE;
+  --color-light-surface-container: #EDEDF9;
+  --color-light-surface-container-high: #E8E7F3;
+  --color-light-surface-container-highest: #E2E1ED;
+  --color-light-on-surface: #1A1B23;
+  --color-light-surface-variant: #E0E1F4;
+  --color-light-on-surface-variant: #434655;
+  --color-light-outline: #747686;
+  --color-light-outline-variant: #C4C5D7;
+
+  --font-display: "Englebert", sans-serif;
+  --font-headline: "Englebert", sans-serif;
+  --font-title: "Capriola", sans-serif;
+  --font-body: "Capriola", sans-serif;
+  --font-label: "Capriola", sans-serif;
+  --font-mono: "Courier Prime", monospace;
+}
+
+@layer base {
+  html {
+    background-color: #FAF8FF;
+    color: #1A1B23;
+    font-family: "Capriola", sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    background-color: #FAF8FF;
+    color: #1A1B23;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  button,
+  a {
+    cursor: pointer;
+  }
+}
+
+.comic-card {
+  border: 2px solid #1A1B23;
+  box-shadow: 4px 4px 0px #1A1B23;
+}
+
+.comic-btn {
+  border: 2px solid #1A1B23;
+  box-shadow: 2px 2px 0px #1A1B23;
+  transition: transform 120ms ease-out, box-shadow 120ms ease-out, background-color 120ms ease-out;
+}
+
+.comic-btn:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 3px 3px 0px #1A1B23;
+}
+
+.comic-btn:active {
+  transform: translate(2px, 2px);
+  box-shadow: 0px 0px 0px #1A1B23;
+}
+
+.comic-btn-lg {
+  border: 2px solid #1A1B23;
+  box-shadow: 3px 3px 0px #1A1B23;
+  transition: transform 120ms ease-out, box-shadow 120ms ease-out, background-color 120ms ease-out;
+}
+
+.comic-btn-lg:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0px #1A1B23;
+}
+
+.comic-btn-lg:active {
+  transform: translate(2px, 2px);
+  box-shadow: 0px 0px 0px #1A1B23;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .comic-btn,
+  .comic-btn-lg {
+    transition: none;
+  }
+  .comic-btn:hover,
+  .comic-btn:active,
+  .comic-btn-lg:hover,
+  .comic-btn-lg:active {
+    transform: none;
+  }
+}
